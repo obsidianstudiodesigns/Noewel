@@ -22,7 +22,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           alt="NOEWEL by Marcelle Van Wyk: model in a teal evening gown beside the gold NOEWEL emblem"
           width={1927}
           height={816}
-          className="block w-full aspect-[2/1] sm:aspect-[1927/816] object-cover object-[75%_50%] sm:object-center"
+          className="block w-full aspect-[4/5] sm:aspect-[1927/816] object-cover object-[5%_50%] sm:object-center"
           loading="eager"
           decoding="async"
           fetchPriority="high"
