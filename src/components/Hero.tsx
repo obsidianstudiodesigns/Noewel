@@ -22,19 +22,19 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           alt="NOEWEL by Marcelle Van Wyk: model in a teal evening gown beside the gold NOEWEL emblem"
           width={1927}
           height={816}
-          className="block w-full h-auto"
+          className="block w-full aspect-[2/1] sm:aspect-[1927/816] object-cover object-[75%_50%] sm:object-center"
           loading="eager"
           decoding="async"
           fetchPriority="high"
           id="hero-first-page-wallpaper"
         />
         {/* Soft fade from the photo into the dark content panel */}
-        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-[#14110E] pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#14110E] pointer-events-none" />
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A063]/60 to-transparent" />
       </div>
 
       {/* Main Interactive Content Layer */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full -mt-2 sm:-mt-10 lg:-mt-16">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-10">
         <div className="max-w-3xl mx-auto space-y-5 text-center pt-4 pb-8">
           
           {/* Editorial Heading */}

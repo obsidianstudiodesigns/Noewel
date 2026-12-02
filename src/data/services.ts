@@ -98,7 +98,7 @@ export const SERVICES: ServiceItem[] = [
       'All-day sweat and humidity resistance'
     ],
     popular: false,
-    image: 'images/evening-glam-v5.jpg',
+    image: 'images/evening-glam-v6.jpg',
     imagePosition: 'object-[center_25%]',
   },
   {
