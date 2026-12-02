@@ -8,7 +8,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#0C0F16] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
+    <footer className="bg-[#0C1113] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Columns */}
