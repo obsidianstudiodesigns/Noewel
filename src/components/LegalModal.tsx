@@ -129,7 +129,7 @@ const TermsAndConditions = () => (
     </P>
 
     <H>1. Business information (ECT Act, section 43)</H>
-    <div className="rounded-xl bg-[#EBDDC6] border border-[#DFCEB7] p-4 text-sm text-[#4F4139] space-y-1">
+    <div className="rounded-xl bg-[#DFC9A8] border border-[#DFCEB7] p-4 text-sm text-[#4F4139] space-y-1">
       <div><strong>Trading name:</strong> NOEWEL.</div>
       <div><strong>Owner:</strong> {BUSINESS_INFO.owner}</div>
       <div><strong>Legal status:</strong> {BUSINESS_INFO.legalStatus}</div>
@@ -252,7 +252,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
       id="legal-modal-overlay"
     >
       <div
-        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#F4EADB] rounded-3xl border border-[#D9C4A1] shadow-2xl"
+        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#E8D5B8] rounded-3xl border border-[#D9C4A1] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
@@ -261,7 +261,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
         <div className="p-5 sm:p-7 pb-0 sm:pb-0 space-y-4">
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 rounded-full bg-[#EFE3D3] text-[#4A3D36] hover:bg-[#DFCBB0] transition-colors cursor-pointer"
+            className="absolute top-4 right-4 p-2 rounded-full bg-[#D6BE98] text-[#4A3D36] hover:bg-[#DFCBB0] transition-colors cursor-pointer"
             aria-label="Close"
           >
             <X className="w-5 h-5" />
@@ -278,7 +278,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider transition-colors cursor-pointer ${
                   activeTab === t.id
                     ? 'btn-noewel-gold text-white shadow-sm'
-                    : 'bg-[#F2E8DA] text-[#5E5148] hover:bg-[#E9DAC6]'
+                    : 'bg-[#E3CCA8] text-[#5E5148] hover:bg-[#E9DAC6]'
                 }`}
               >
                 {t.icon}

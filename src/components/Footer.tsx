@@ -8,11 +8,11 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#F7DDCB] text-[#1F1712] pt-16 pb-12 border-t border-[#E3BFA8]">
+    <footer className="bg-[#DDC5A0] text-[#1F1712] pt-16 pb-12 border-t border-[#C9AA7E]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#E3BFA8]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#C9AA7E]">
           
           {/* Brand Column */}
           <div className="space-y-4">
@@ -115,7 +115,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Legal Links & Business Disclosure */}
-        <div className="pt-8 flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#E3BFA8] pb-8">
+        <div className="pt-8 flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#C9AA7E] pb-8">
           <nav className="flex flex-wrap gap-x-6 gap-y-2 text-[11px] uppercase tracking-wider" aria-label="Legal">
             <a href="#privacy-policy" className="text-[#2A1F18] font-medium hover:text-[#8A5E22] transition-colors">Privacy Policy (POPIA)</a>
             <a href="#terms-and-conditions" className="text-[#2A1F18] font-medium hover:text-[#8A5E22] transition-colors">Terms & Conditions</a>

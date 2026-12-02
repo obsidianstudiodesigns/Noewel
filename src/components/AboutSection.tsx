@@ -5,15 +5,15 @@ import { ABOUT_STORY, BUSINESS_INFO } from '../data/services';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-20 relative bg-[#EEE0CA]/70 overflow-hidden border-y border-[#EADBCA]/60">
+    <section id="about" className="py-20 relative bg-[#E0C9A6]/70 overflow-hidden border-y border-[#D6BE98]/60">
       {/* Decorative Warm Ambient Gradients */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-b from-[#EEDDC4]/30 to-transparent rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-t from-[#EADBCA]/30 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-b from-[#D6BE98]/30 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-t from-[#D6BE98]/30 to-transparent rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Luxury Invitation Letter Card */}
-        <div className="relative rounded-3xl bg-[#F4EADB] p-8 sm:p-12 lg:p-16 border border-[#DFCBB0] shadow-xl text-center">
+        <div className="relative rounded-3xl bg-[#E8D5B8] p-8 sm:p-12 lg:p-16 border border-[#DFCBB0] shadow-xl text-center">
           
           {/* Inner Decorative Corner Filigree Borders */}
           <div className="absolute top-4 left-4 w-8 h-8 border-t-2 border-l-2 border-[#B07B38]/60 rounded-tl-lg pointer-events-none" />
@@ -60,7 +60,7 @@ export const AboutSection: React.FC = () => {
           </div>
 
           {/* Signature Sign-off */}
-          <div className="mt-12 pt-8 border-t border-[#EBDBC6] max-w-md mx-auto space-y-2">
+          <div className="mt-12 pt-8 border-t border-[#D6BE98] max-w-md mx-auto space-y-2">
             <span className="font-script-luxury text-3xl text-[#936425]">
               {ABOUT_STORY.signoff}
             </span>
@@ -73,8 +73,8 @@ export const AboutSection: React.FC = () => {
           </div>
 
           {/* Pillars */}
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-left pt-6 border-t border-[#F0E2D1]">
-            <div className="p-4 rounded-xl bg-[#ECDCC3]/50 border border-[#EBDCC8] flex items-start gap-3">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-left pt-6 border-t border-[#D6BE98]">
+            <div className="p-4 rounded-xl bg-[#DFC8A4]/50 border border-[#D6BE98] flex items-start gap-3">
               <Award className="w-5 h-5 text-[#A8752D] shrink-0 mt-0.5" />
               <div>
                 <h4 className="font-display-luxury text-xs font-bold uppercase tracking-wider text-[#3D332D]">
@@ -86,7 +86,7 @@ export const AboutSection: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#ECDCC3]/50 border border-[#EBDCC8] flex items-start gap-3">
+            <div className="p-4 rounded-xl bg-[#DFC8A4]/50 border border-[#D6BE98] flex items-start gap-3">
               <CheckCircle className="w-5 h-5 text-[#A8752D] shrink-0 mt-0.5" />
               <div>
                 <h4 className="font-display-luxury text-xs font-bold uppercase tracking-wider text-[#3D332D]">
@@ -98,7 +98,7 @@ export const AboutSection: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#ECDCC3]/50 border border-[#EBDCC8] flex items-start gap-3">
+            <div className="p-4 rounded-xl bg-[#DFC8A4]/50 border border-[#D6BE98] flex items-start gap-3">
               <Heart className="w-5 h-5 text-[#A8752D] shrink-0 mt-0.5" />
               <div>
                 <h4 className="font-display-luxury text-xs font-bold uppercase tracking-wider text-[#3D332D]">

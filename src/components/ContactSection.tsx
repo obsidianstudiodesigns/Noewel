@@ -8,7 +8,7 @@ interface ContactSectionProps {
 
 export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking }) => {
   return (
-    <section id="contact" className="py-24 relative bg-[#EEE0CA] border-t border-[#EBDCC8]">
+    <section id="contact" className="py-24 relative bg-[#E0C9A6] border-t border-[#D6BE98]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
@@ -26,14 +26,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
           {/* Contact Details & Info Card */}
           <div className="lg:col-span-6 space-y-6">
             
-            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-8 shadow-lg space-y-6">
+            <div className="rounded-3xl bg-[#E8D5B8] border border-[#DFCBB0] p-8 shadow-lg space-y-6">
               <h3 className="font-display-luxury text-xl font-bold text-[#2A231E]">
                 Studio Details
               </h3>
 
               {/* Address Item */}
-              <div className="flex items-start gap-4 pb-5 border-b border-[#F0E3D3]">
-                <div className="w-11 h-11 rounded-2xl bg-[#F4E8D7] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
+              <div className="flex items-start gap-4 pb-5 border-b border-[#D6BE98]">
+                <div className="w-11 h-11 rounded-2xl bg-[#E3CCA8] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
@@ -59,8 +59,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
               </div>
 
               {/* Phone & WhatsApp Item */}
-              <div className="flex items-start gap-4 pb-5 border-b border-[#F0E3D3]">
-                <div className="w-11 h-11 rounded-2xl bg-[#F4E8D7] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
+              <div className="flex items-start gap-4 pb-5 border-b border-[#D6BE98]">
+                <div className="w-11 h-11 rounded-2xl bg-[#E3CCA8] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
@@ -80,8 +80,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
               </div>
 
               {/* Email Item */}
-              <div className="flex items-start gap-4 pb-5 border-b border-[#F0E3D3]">
-                <div className="w-11 h-11 rounded-2xl bg-[#F4E8D7] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
+              <div className="flex items-start gap-4 pb-5 border-b border-[#D6BE98]">
+                <div className="w-11 h-11 rounded-2xl bg-[#E3CCA8] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
@@ -102,7 +102,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
 
               {/* Studio Hours */}
               <div className="flex items-start gap-4">
-                <div className="w-11 h-11 rounded-2xl bg-[#F4E8D7] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
+                <div className="w-11 h-11 rounded-2xl bg-[#E3CCA8] flex items-center justify-center text-[#936425] shrink-0 shadow-xs">
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
@@ -136,27 +136,27 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
           <div className="lg:col-span-6 space-y-6">
             
             {/* Client Preparation Tips */}
-            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-8 shadow-lg space-y-4">
+            <div className="rounded-3xl bg-[#E8D5B8] border border-[#DFCBB0] p-8 shadow-lg space-y-4">
               <h3 className="font-display-luxury text-xl font-bold text-[#2A231E]">
                 Client Prep Guidelines
               </h3>
               
               <div className="space-y-3 text-xs sm:text-sm text-[#54483F] leading-relaxed font-light">
-                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#DFC8A4] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     ☀️ Spray Tan Preparation (R420)
                   </strong>
                   Exfoliate thoroughly 24 hours prior. Arrive with clean, bare skin—free of perfumes, deodorants, or body lotions. Wear loose, dark clothing and flip-flops to your session.
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#DFC8A4] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     💄 Makeup Appointment Preparation
                   </strong>
                   Arrive with a freshly cleansed face and your favorite daily moisturizer applied. If you have inspiration photos or your dress fabric/color, share them prior to your consultation.
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#DFC8A4] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     🧴 Premium Sunbed Tanning Lotions
                   </strong>
@@ -166,8 +166,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
             </div>
 
             {/* Kroonstad Map Frame */}
-            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-4 shadow-lg overflow-hidden">
-              <div className="rounded-2xl overflow-hidden border border-[#D9C4A1] relative h-64 bg-[#EADDCB]">
+            <div className="rounded-3xl bg-[#E8D5B8] border border-[#DFCBB0] p-4 shadow-lg overflow-hidden">
+              <div className="rounded-2xl overflow-hidden border border-[#D9C4A1] relative h-64 bg-[#D6BE98]">
                 {/* Embed OpenStreetMap / Interactive Map for Kroonstad */}
                 <iframe
                   title="Noewel Location Map - Kiepersol Street, Jordania, Kroonstad"
@@ -176,7 +176,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
                   loading="lazy"
                 />
                 
-                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#F4EADB]/95 backdrop-blur-sm border border-[#D8C09A] flex items-center justify-between shadow-md">
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#E8D5B8]/95 backdrop-blur-sm border border-[#D8C09A] flex items-center justify-between shadow-md">
                   <div className="space-y-0.5">
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#8A5E22]">
                       Noewel Studio

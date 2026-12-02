@@ -55,7 +55,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F4EADB] text-[#2C2420] relative selection:bg-[#E8D8C3] selection:text-[#2C2420]">
+    <div className="min-h-screen flex flex-col bg-[#E8D5B8] text-[#2C2420] relative selection:bg-[#E8D8C3] selection:text-[#2C2420]">
       {/* Navigation Header */}
       <Navbar onOpenBooking={() => handleOpenBooking()} />
 
