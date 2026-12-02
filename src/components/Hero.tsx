@@ -1,8 +1,6 @@
 import React from 'react';
 import { Calendar, Phone, MapPin } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/services';
-import desktopWallpaper from '../assets/images/landing-page.jpg';
-import mobileWallpaper from '../assets/images/landing-page-mobile.jpg';
 
 interface HeroProps {
   onOpenBooking: () => void;
@@ -12,36 +10,32 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
   return (
     <section
       id="home"
-      className="relative isolate min-h-screen w-full flex flex-col justify-between overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10"
+      className="relative isolate w-full flex flex-col overflow-hidden bg-[#14110E] pb-8 sm:pb-10"
     >
-      {/* Responsive First Page Wallpaper:
-          - landing-page-mobile.jpg for mobile phones and handheld devices (< 768px)
-          - landing-page.jpg for desktop and widescreen displays (>= 768px)
-      */}
-      <div className="absolute inset-0 w-full h-full z-0 bg-[#251E1A] overflow-hidden pointer-events-none">
-        <picture className="w-full h-full block">
-          {/* Mobile phones and handheld devices */}
-          <source media="(max-width: 767px)" srcSet={mobileWallpaper} />
-          {/* Desktop and larger screens */}
-          <source media="(min-width: 768px)" srcSet={desktopWallpaper} />
-          <img
-            src={desktopWallpaper}
-            alt="Noewel Professional Makeup & Tanning - First Page Wallpaper"
-            className="w-full h-full object-cover object-center transform scale-100 transition-transform duration-1000"
-            loading="eager"
-            decoding="async"
-            referrerPolicy="no-referrer"
-            id="hero-first-page-wallpaper"
-          />
-        </picture>
+      {/* Cream strip behind the fixed navbar so the wallpaper starts cleanly below it */}
+      <div className="h-[76px] sm:h-[84px] bg-[#FAF7F2]" aria-hidden="true" />
 
-        {/* Subtle Luxury Gradient Vignette for Contrast & Readability */}
-        <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/80 via-black/35 to-black/50 md:from-black/75 md:via-black/30 md:to-black/40" />
+      {/* Landing wallpaper: shown at its native proportions so the model and NOEWEL emblem are never cropped */}
+      <div className="relative w-full">
+        <img
+          src="images/noewel-banner.jpg"
+          alt="NOEWEL by Marcelle Van Wyk: model in a teal evening gown beside the gold NOEWEL emblem"
+          width={1927}
+          height={816}
+          className="block w-full h-auto"
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
+          id="hero-first-page-wallpaper"
+        />
+        {/* Soft fade from the photo into the dark content panel */}
+        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-[#14110E] pointer-events-none" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A063]/60 to-transparent" />
       </div>
 
       {/* Main Interactive Content Layer */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto">
-        <div className="max-w-3xl mx-auto md:mx-0 space-y-5 text-center md:text-left py-6">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full -mt-2 sm:-mt-10 lg:-mt-16">
+        <div className="max-w-3xl mx-auto space-y-5 text-center pt-4 pb-8">
           
           {/* Editorial Heading */}
           <div className="space-y-2 drop-shadow-md">
@@ -57,7 +51,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           </div>
 
           {/* Luxury Description */}
-          <p className="text-sm sm:text-base lg:text-lg text-white/90 font-light leading-relaxed max-w-xl mx-auto md:mx-0 drop-shadow-sm">
+          <p className="text-sm sm:text-base lg:text-lg text-white/90 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-sm">
             Welcome to <strong className="font-semibold text-white">NOEWEL</strong> by Marcelle Van Wyk — where beauty
             is elevated into an experience. From luxury glam makeup and bespoke makeovers to bridal artistry,
             matric farewell glam and natural, streak-free spray tanning, every service is thoughtfully created
@@ -65,7 +59,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           </p>
 
           {/* Direct WhatsApp Booking & Exploration Actions */}
-          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5 pt-2">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
             <button
               onClick={onOpenBooking}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full btn-noewel-gold text-white text-xs font-semibold uppercase tracking-[0.22em] shadow-xl hover:shadow-2xl  active:scale-[0.99] transition-all cursor-pointer"
@@ -85,7 +79,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           </div>
 
           {/* Credentials: training & memberships */}
-          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3 sm:gap-4 pt-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-4">
             <div className="flex w-full max-w-[19rem] sm:w-auto sm:max-w-none items-center gap-3 pl-1.5 pr-5 py-1.5 rounded-full bg-black/35 backdrop-blur-md border border-white/20">
               <img
                 src="images/ubella-logo.png"

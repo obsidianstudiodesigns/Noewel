@@ -1,7 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { BrandBanner } from './components/BrandBanner';
 import { AboutSection } from './components/AboutSection';
 import { ServicesSection } from './components/ServicesSection';
 import { WorkbookGallery } from './components/WorkbookGallery';
@@ -64,9 +63,6 @@ export default function App() {
       <main className="flex-1">
         {/* Landing Page Hero (Responsive for Desktop & Mobile) */}
         <Hero onOpenBooking={() => handleOpenBooking('spray-tan')} />
-
-        {/* Editorial brand banner */}
-        <BrandBanner />
 
         {/* Brand Story & Mission (About us flyer extract) */}
         <AboutSection />
