@@ -85,7 +85,8 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               id={`service-card-${service.id}`}
             >
               {/* Popular / Flyer Badge */}
-              {service.flyerHighlight && (
+              {/* Flyer cards already show the price on the flyer, so the badge would only cover the logo */}
+              {service.flyerHighlight && service.imageFit !== 'full' && (
                 <div className="absolute top-3 right-3 z-10 px-3 py-1 rounded-full bg-[#A8752D] text-white text-[10px] font-bold uppercase tracking-widest shadow-xs">
                   {service.flyerHighlight}
                 </div>
@@ -101,18 +102,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                   }`}
                 >
                   {service.imageFit === 'full' ? (
-                    // Full flyer, uncropped, in a fixed-size box so all flyer cards match
-                    <div className="relative aspect-[5/6] w-full flex items-center justify-center">
-                      <img
-                        src={service.image}
-                        alt=""
-                        aria-hidden="true"
-                        className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-70"
-                      />
+                                        // Flyers are 2:3, so the box matches that shape and the flyer fills it edge to edge (no grey side bars)
+                    <div className="relative aspect-[2/3] w-full">
                       <img
                         src={service.image}
                         alt={service.name}
-                        className="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+                        className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                         referrerPolicy="no-referrer"
                       />
                     </div>

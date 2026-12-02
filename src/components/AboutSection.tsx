@@ -7,8 +7,8 @@ export const AboutSection: React.FC = () => {
   return (
     <section id="about" className="pt-10 pb-20 sm:pt-14 relative bg-[#022538]/70 overflow-hidden border-y border-[#1F4256]/60">
       {/* Decorative Warm Ambient Gradients */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-b from-[#0B3349]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-t from-[#0B3349]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-b from-[#C9A063]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-t from-[#C9A063]/10 to-transparent rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         

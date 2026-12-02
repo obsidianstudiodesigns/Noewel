@@ -30,7 +30,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
         />
         {/* Soft fade from the photo into the dark content panel */}
         <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#001D2F] pointer-events-none" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#0B3349]/60 to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A063]/60 to-transparent" />
       </div>
 
       {/* Main Interactive Content Layer */}
@@ -44,7 +44,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
             </h2>
             <h1 className="font-display-luxury text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
               Professional Makeup <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F5DDB8] via-[#0B3349] to-[#B98544]">
+              <span className="text-[#E2B47A]">
                 & Sun-Kissed Tanning
               </span>
             </h1>
