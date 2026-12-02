@@ -7,7 +7,7 @@ export const WorkbookGallery: React.FC = () => {
   const [activeModalItem, setActiveModalItem] = useState<TransformationItem | null>(null);
 
   return (
-    <section id="workbook" className="py-24 relative bg-[#151E20] border-t border-[#34403F]">
+    <section id="workbook" className="py-24 relative bg-[#022538] border-t border-[#1F4256]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
@@ -35,7 +35,7 @@ export const WorkbookGallery: React.FC = () => {
               key={item.id}
               type="button"
               onClick={() => setActiveModalItem(item)}
-              className="relative block w-full rounded-3xl bg-[#1A2426] border border-[#34403F] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+              className="relative block w-full rounded-3xl bg-[#062B40] border border-[#1F4256] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
               id={`workbook-card-${item.id}`}
               aria-label="View before and after image"
             >
@@ -63,7 +63,7 @@ export const WorkbookGallery: React.FC = () => {
           <div className="relative max-w-4xl w-full" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setActiveModalItem(null)}
-              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#1A2426] text-[#F1E7D8] hover:bg-[#283436] shadow-lg transition-colors cursor-pointer"
+              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#062B40] text-[#F1E7D8] hover:bg-[#113B52] shadow-lg transition-colors cursor-pointer"
               aria-label="Close image"
             >
               <X className="w-5 h-5" />
@@ -71,7 +71,7 @@ export const WorkbookGallery: React.FC = () => {
             <img
               src={activeModalItem.image}
               alt="Noewel makeup before and after"
-              className="w-full h-auto max-h-[88vh] object-contain rounded-2xl border border-[#34403F] shadow-2xl"
+              className="w-full h-auto max-h-[88vh] object-contain rounded-2xl border border-[#1F4256] shadow-2xl"
               referrerPolicy="no-referrer"
             />
           </div>

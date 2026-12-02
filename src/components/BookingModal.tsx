@@ -68,14 +68,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({
       id="booking-modal-overlay"
     >
       <div
-        className="relative w-full max-w-xl max-h-[92vh] overflow-y-auto bg-[#1A2426] rounded-3xl border border-[#5A4D36] shadow-2xl p-6 sm:p-8"
+        className="relative w-full max-w-xl max-h-[92vh] overflow-y-auto bg-[#062B40] rounded-3xl border border-[#5A4D36] shadow-2xl p-6 sm:p-8"
         onClick={(e) => e.stopPropagation()}
         id="booking-modal-content"
       >
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-5 right-5 p-2 rounded-full bg-[#283436] text-[#CFC4B4] hover:bg-[#212C2E] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 p-2 rounded-full bg-[#113B52] text-[#CFC4B4] hover:bg-[#0B3349] transition-colors cursor-pointer"
           aria-label="Close booking modal"
         >
           <X className="w-5 h-5" />
@@ -83,7 +83,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
 
         {/* Modal Header */}
         <div className="text-center space-y-2 mb-6">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#212C2E] text-[#D4A865] text-[10px] font-bold uppercase tracking-[0.2em]">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0B3349] text-[#D4A865] text-[10px] font-bold uppercase tracking-[0.2em]">
             <Sparkles className="w-3 h-3" />
             <span>Instant WhatsApp Booking</span>
           </div>
@@ -106,7 +106,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
             <select
               value={selectedServiceId}
               onChange={(e) => setSelectedServiceId(e.target.value)}
-              className="w-full px-4 py-3 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+              className="w-full px-4 py-3 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
               id="booking-service-select"
             >
               {SERVICES.map((s) => (
@@ -130,7 +130,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 placeholder="e.g. Marcelle"
                 value={clientName}
                 onChange={(e) => setClientName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+                className="w-full px-4 py-2.5 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
                 id="booking-client-name"
               />
             </div>
@@ -145,7 +145,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 placeholder="e.g. 082 123 4567"
                 value={clientPhone}
                 onChange={(e) => setClientPhone(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+                className="w-full px-4 py-2.5 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
                 id="booking-client-phone"
               />
             </div>
@@ -162,7 +162,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 type="date"
                 value={preferredDate}
                 onChange={(e) => setPreferredDate(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+                className="w-full px-4 py-2.5 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
                 id="booking-preferred-date"
               />
             </div>
@@ -175,7 +175,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
               <select
                 value={preferredTime}
                 onChange={(e) => setPreferredTime(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+                className="w-full px-4 py-2.5 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
                 id="booking-preferred-time"
               >
                 <option value="09:00 AM">09:00 AM (Morning)</option>
@@ -199,17 +199,17 @@ export const BookingModal: React.FC<BookingModalProps> = ({
               placeholder="e.g. Matric farewell dress is emerald green, or bride requesting trial session..."
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
-              className="w-full px-4 py-2.5 rounded-xl border border-[#34403F] bg-[#0E1416] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
+              className="w-full px-4 py-2.5 rounded-xl border border-[#1F4256] bg-[#001726] text-[#F1E7D8] text-sm focus:outline-none focus:ring-2 focus:ring-[#A8752D]"
               id="booking-notes"
             />
           </div>
 
           {/* Live Message Preview Accordion */}
-          <div className="p-3.5 rounded-xl bg-[#212C2E] border border-[#34403F] space-y-1.5">
+          <div className="p-3.5 rounded-xl bg-[#0B3349] border border-[#1F4256] space-y-1.5">
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#D4A865] block">
               Live WhatsApp Message Preview:
             </span>
-            <p className="text-xs text-[#CFC4B4] whitespace-pre-line font-mono bg-black/25 p-2.5 rounded-lg border border-[#34403F] max-h-28 overflow-y-auto">
+            <p className="text-xs text-[#CFC4B4] whitespace-pre-line font-mono bg-black/25 p-2.5 rounded-lg border border-[#1F4256] max-h-28 overflow-y-auto">
               {constructWhatsAppMessage()}
             </p>
           </div>

@@ -20,19 +20,19 @@ export const Logo: React.FC<LogoProps> = ({
     xl: 'h-32 sm:h-40',
   };
 
-  // The source logo is 1112x559: wordmark occupies the top ~33%, emblem the bottom ~60%
+  // The source logo is 900x440: wordmark occupies the top ~30%, emblem the bottom ~62%
   const crop = {
-    full: { aspect: 'aspect-[1112/559]', position: 'object-center' },
-    'text-only': { aspect: 'aspect-[1112/190]', position: 'object-top' },
-    'mark-only': { aspect: 'aspect-[190/340]', position: 'object-bottom' },
+    full: { aspect: 'aspect-[900/440]', position: 'object-center' },
+    'text-only': { aspect: 'aspect-[900/134]', position: 'object-top' },
+    'mark-only': { aspect: 'aspect-[160/272]', position: 'object-bottom' },
   }[variant];
 
   return (
     <div className={`flex flex-col items-center justify-center select-none shrink-0 ${className}`}>
       <img
-        src="images/noewel-logo.png"
+        src="images/noewel-logo-v2.png"
         alt="NOEWEL. Professional Makeup & Tanning"
-        className={`${heightConfig[size]} ${crop.aspect} w-auto max-w-none shrink-0 object-cover ${crop.position} drop-shadow-sm`}
+        className={`${heightConfig[size]} ${crop.aspect} w-auto max-w-none shrink-0 object-cover ${crop.position}`}
         draggable={false}
       />
     </div>

@@ -36,8 +36,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       id="main-navbar"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#11191A]/95 backdrop-blur-md shadow-lg py-2.5 border-b border-[#C9A063]/25'
-          : 'bg-[#11191A] py-4 border-b border-[#C9A063]/25'
+          ? 'bg-[#001D2F]/95 backdrop-blur-md shadow-lg py-2.5 border-b border-[#C9A063]/25'
+          : 'bg-[#001D2F] py-4 border-b border-[#C9A063]/25'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -49,12 +49,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
             id="nav-logo-link"
           >
             {onDark ? (
-              /* Clean gold wordmark taken from the banner, so it matches the big logo on the dark bar */
+              /* High-quality gold wordmark from the redrawn NOEWEL. logo */
               <img
-                src="images/noewel-wordmark-dark.png"
+                src="images/noewel-wordmark-v2.png"
                 alt="NOEWEL. Professional Makeup & Tanning"
-                width={520}
-                height={78}
+                width={1085}
+                height={162}
                 className="h-6 sm:h-7 w-auto select-none"
                 draggable={false}
               />
@@ -132,7 +132,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div
-          className="md:hidden bg-[#1A2426] border-b border-[#34403F] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
+          className="md:hidden bg-[#062B40] border-b border-[#1F4256] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
           id="mobile-drawer"
         >
           <div className="flex flex-col space-y-3 pt-2">
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-sm font-medium tracking-[0.15em] uppercase text-[#CFC4B4] hover:text-[#C9A063] py-2 border-b border-[#34403F]"
+                className="text-sm font-medium tracking-[0.15em] uppercase text-[#CFC4B4] hover:text-[#C9A063] py-2 border-b border-[#1F4256]"
               >
                 {link.label}
               </a>

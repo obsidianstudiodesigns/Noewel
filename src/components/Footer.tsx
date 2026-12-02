@@ -8,7 +8,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#0C1113] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
+    <footer className="bg-[#00141F] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Columns */}
@@ -18,10 +18,10 @@ export const Footer: React.FC = () => {
           <div className="space-y-4">
             <div className="flex items-start">
               <img
-                src="images/noewel-wordmark-dark.png"
+                src="images/noewel-wordmark-v2.png"
                 alt="NOEWEL. Professional Makeup & Tanning"
-                width={520}
-                height={78}
+                width={1085}
+                height={162}
                 className="h-8 w-auto select-none"
                 draggable={false}
               />

@@ -10,10 +10,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
   return (
     <section
       id="home"
-      className="relative isolate w-full flex flex-col overflow-hidden bg-[#11191A] pb-8 sm:pb-10"
+      className="relative isolate w-full flex flex-col overflow-hidden bg-[#001D2F] pb-5 sm:pb-6"
     >
       {/* Dark strip behind the fixed navbar so the wallpaper starts cleanly below it */}
-      <div className="h-[76px] sm:h-[84px] bg-[#11191A]" aria-hidden="true" />
+      <div className="h-[76px] sm:h-[84px] bg-[#001D2F]" aria-hidden="true" />
 
       {/* Landing wallpaper: shown at its native proportions so the model and NOEWEL emblem are never cropped */}
       <div className="relative w-full">
@@ -29,13 +29,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           id="hero-first-page-wallpaper"
         />
         {/* Soft fade from the photo into the dark content panel */}
-        <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#11191A] pointer-events-none" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#212C2E]/60 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#001D2F] pointer-events-none" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#0B3349]/60 to-transparent" />
       </div>
 
       {/* Main Interactive Content Layer */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-10">
-        <div className="max-w-3xl mx-auto space-y-5 text-center pt-4 pb-8">
+        <div className="max-w-3xl mx-auto space-y-5 text-center pt-4 pb-5">
           
           {/* Editorial Heading */}
           <div className="space-y-2 drop-shadow-md">
@@ -44,7 +44,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
             </h2>
             <h1 className="font-display-luxury text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
               Professional Makeup <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F5DDB8] via-[#212C2E] to-[#B98544]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F5DDB8] via-[#0B3349] to-[#B98544]">
                 & Sun-Kissed Tanning
               </span>
             </h1>
@@ -110,7 +110,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
 
       {/* Bottom Bar: Studio Address & Contacts */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-white/15 text-white/80 text-xs">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 border-t border-white/15 text-white/80 text-xs">
           
           <div className="flex items-center gap-4 text-[11px] tracking-wider uppercase">
             <span className="inline-flex items-center gap-1.5 text-white/90">
@@ -126,10 +126,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
               {BUSINESS_INFO.phoneDisplay}
             </a>
           </div>
-
-          <span className="text-[11px] tracking-widest uppercase text-white/60">
-            Marcelle Van Wyk · Kroonstad
-          </span>
         </div>
       </div>
     </section>
