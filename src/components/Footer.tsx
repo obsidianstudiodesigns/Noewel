@@ -8,7 +8,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#0E1110] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
+    <footer className="bg-[#0C0F16] text-[#F1E7D8] pt-16 pb-12 border-t border-[#5A4D36]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Columns */}
@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
                 <a href="#about" className="hover:text-[#D4A865] transition-colors">A Beautiful New Beginning (About)</a>
               </li>
               <li>
-                <a href="#services" className="hover:text-[#D4A865] transition-colors">Professional Spray Tan (R420)</a>
+                <a href="#services" className="hover:text-[#D4A865] transition-colors">Professional Spray Tan (R480)</a>
               </li>
               <li>
                 <a href="#workbook" className="hover:text-[#D4A865] transition-colors">Client Workbook (Before & After)</a>
@@ -73,7 +73,7 @@ export const Footer: React.FC = () => {
               <li>Mini Makeover (Makeup + Hair) — <span className="text-[#D9AE6C]">R1000</span></li>
               <li>Evening & Special Event Glam — <span className="text-[#D9AE6C]">R800</span></li>
               <li>Ultimate Luxe Glow Package — <span className="text-[#D9AE6C]">R1300</span></li>
-              <li>Professional Spray Tan — <span className="text-[#D9AE6C]">R420</span></li>
+              <li>Professional Spray Tan — <span className="text-[#D9AE6C]">R480</span></li>
               <li>Sunbed Tanning Lotion (100ml) — <span className="text-[#D9AE6C]">R150</span></li>
               <li>HOT Tingle Tanning Lotion (100ml) — <span className="text-[#D9AE6C]">R220</span></li>
             </ul>

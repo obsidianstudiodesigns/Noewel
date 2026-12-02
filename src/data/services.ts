@@ -140,7 +140,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'spray-tan',
     name: 'Professional Spray Tan',
     category: 'tanning',
-    price: 'R420',
+    price: 'R480',
     priceNote: 'per spray tan',
     duration: '30 mins',
     description: 'A flawless, natural-looking sun-kissed glow tailored precisely to your skin undertone. Enhances your natural contours and confidence without harsh streaks.',
@@ -154,7 +154,7 @@ export const SERVICES: ServiceItem[] = [
     popular: true,
     image: 'images/spray-tan.jpg',
     imageHeight: 'aspect-[5/6]',
-    flyerHighlight: 'Sun-kissed GLOW · R420',
+    flyerHighlight: 'Sun-kissed GLOW · R480',
   },
   {
     id: 'tanning-lotion',

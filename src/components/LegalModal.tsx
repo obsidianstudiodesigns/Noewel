@@ -129,7 +129,7 @@ const TermsAndConditions = () => (
     </P>
 
     <H>1. Business information (ECT Act, section 43)</H>
-    <div className="rounded-xl bg-[#232A25] border border-[#3A3D31] p-4 text-sm text-[#CFC4B4] space-y-1">
+    <div className="rounded-xl bg-[#212937] border border-[#343B4A] p-4 text-sm text-[#CFC4B4] space-y-1">
       <div><strong>Trading name:</strong> NOEWEL.</div>
       <div><strong>Owner:</strong> {BUSINESS_INFO.owner}</div>
       <div><strong>Legal status:</strong> {BUSINESS_INFO.legalStatus}</div>
@@ -252,7 +252,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
       id="legal-modal-overlay"
     >
       <div
-        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#1C221E] rounded-3xl border border-[#5A4D36] shadow-2xl"
+        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#1A212D] rounded-3xl border border-[#5A4D36] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
@@ -261,7 +261,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
         <div className="p-5 sm:p-7 pb-0 sm:pb-0 space-y-4">
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 rounded-full bg-[#2A302A] text-[#CFC4B4] hover:bg-[#232A25] transition-colors cursor-pointer"
+            className="absolute top-4 right-4 p-2 rounded-full bg-[#283041] text-[#CFC4B4] hover:bg-[#212937] transition-colors cursor-pointer"
             aria-label="Close"
           >
             <X className="w-5 h-5" />
@@ -270,7 +270,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
             <h3 className="font-display-luxury text-xl sm:text-2xl font-bold text-[#F1E7D8]">Legal Information</h3>
             <p className="text-xs text-[#A89D8E] mt-1">Last updated: {BUSINESS_INFO.legalLastUpdated}</p>
           </div>
-          <div className="flex flex-wrap gap-2 border-b border-[#3A3D31] pb-4">
+          <div className="flex flex-wrap gap-2 border-b border-[#343B4A] pb-4">
             {tabs.map((t) => (
               <button
                 key={t.id}
@@ -278,7 +278,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider transition-colors cursor-pointer ${
                   activeTab === t.id
                     ? 'btn-noewel-gold text-white shadow-sm'
-                    : 'bg-[#232A25] text-[#CFC4B4] hover:bg-[#232A25]'
+                    : 'bg-[#212937] text-[#CFC4B4] hover:bg-[#212937]'
                 }`}
               >
                 {t.icon}
