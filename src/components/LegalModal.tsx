@@ -129,7 +129,7 @@ const TermsAndConditions = () => (
     </P>
 
     <H>1. Business information (ECT Act, section 43)</H>
-    <div className="rounded-xl bg-[#F4EDE2] border border-[#DFCEB7] p-4 text-sm text-[#4F4139] space-y-1">
+    <div className="rounded-xl bg-[#EBDDC6] border border-[#DFCEB7] p-4 text-sm text-[#4F4139] space-y-1">
       <div><strong>Trading name:</strong> NOEWEL.</div>
       <div><strong>Owner:</strong> {BUSINESS_INFO.owner}</div>
       <div><strong>Legal status:</strong> {BUSINESS_INFO.legalStatus}</div>
@@ -252,7 +252,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
       id="legal-modal-overlay"
     >
       <div
-        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#FAF7F2] rounded-3xl border border-[#D9C4A1] shadow-2xl"
+        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#F4EADB] rounded-3xl border border-[#D9C4A1] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"

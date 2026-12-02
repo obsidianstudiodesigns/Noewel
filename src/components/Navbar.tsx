@@ -36,7 +36,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       id="main-navbar"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#FAF7F2]/95 backdrop-blur-md shadow-sm py-2.5 border-b border-[#EBDCC8]/60'
+          ? 'bg-[#F4EADB]/95 backdrop-blur-md shadow-sm py-2.5 border-b border-[#EBDCC8]/60'
           : 'bg-[#14110E] py-4 border-b border-[#C9A063]/25'
       }`}
     >
@@ -48,7 +48,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
             className="group flex items-center gap-3 shrink-0 transition-opacity hover:opacity-90"
             id="nav-logo-link"
           >
-            <Logo variant="full" size="sm" />
+            {onDark ? (
+              /* Clean gold wordmark taken from the banner, so it matches the big logo on the dark bar */
+              <img
+                src="images/noewel-wordmark-dark.png"
+                alt="NOEWEL. Professional Makeup & Tanning"
+                width={520}
+                height={78}
+                className="h-6 sm:h-7 w-auto select-none"
+                draggable={false}
+              />
+            ) : (
+              <Logo variant="full" size="sm" />
+            )}
             <div className="hidden sm:flex flex-col border-l border-[#D6BC94]/50 pl-3">
               <span className="text-[10px] tracking-[0.25em] uppercase text-[#8A5E22] font-medium font-sans">
                 Professional
@@ -120,7 +132,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div
-          className="md:hidden bg-[#FAF7F2] border-b border-[#EADDCB] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
+          className="md:hidden bg-[#F4EADB] border-b border-[#EADDCB] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
           id="mobile-drawer"
         >
           <div className="flex flex-col space-y-3 pt-2">

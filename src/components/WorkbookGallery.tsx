@@ -7,7 +7,7 @@ export const WorkbookGallery: React.FC = () => {
   const [activeModalItem, setActiveModalItem] = useState<TransformationItem | null>(null);
 
   return (
-    <section id="workbook" className="py-24 relative bg-[#F7F2EB] border-t border-[#EBDBC6]">
+    <section id="workbook" className="py-24 relative bg-[#EEE0CA] border-t border-[#EBDBC6]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
@@ -35,7 +35,7 @@ export const WorkbookGallery: React.FC = () => {
               key={item.id}
               type="button"
               onClick={() => setActiveModalItem(item)}
-              className="relative block w-full rounded-3xl bg-[#FAF7F2] border border-[#DFCBB0] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+              className="relative block w-full rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
               id={`workbook-card-${item.id}`}
               aria-label="View before and after image"
             >
@@ -63,7 +63,7 @@ export const WorkbookGallery: React.FC = () => {
           <div className="relative max-w-4xl w-full" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setActiveModalItem(null)}
-              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#FAF7F2] text-[#3D332D] hover:bg-[#EDE0D0] shadow-lg transition-colors cursor-pointer"
+              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#F4EADB] text-[#3D332D] hover:bg-[#EDE0D0] shadow-lg transition-colors cursor-pointer"
               aria-label="Close image"
             >
               <X className="w-5 h-5" />

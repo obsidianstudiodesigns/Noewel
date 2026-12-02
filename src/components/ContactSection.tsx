@@ -8,7 +8,7 @@ interface ContactSectionProps {
 
 export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking }) => {
   return (
-    <section id="contact" className="py-24 relative bg-[#F7F2EB] border-t border-[#EBDCC8]">
+    <section id="contact" className="py-24 relative bg-[#EEE0CA] border-t border-[#EBDCC8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
@@ -26,7 +26,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
           {/* Contact Details & Info Card */}
           <div className="lg:col-span-6 space-y-6">
             
-            <div className="rounded-3xl bg-[#FAF7F2] border border-[#DFCBB0] p-8 shadow-lg space-y-6">
+            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-8 shadow-lg space-y-6">
               <h3 className="font-display-luxury text-xl font-bold text-[#2A231E]">
                 Studio Details
               </h3>
@@ -136,27 +136,27 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
           <div className="lg:col-span-6 space-y-6">
             
             {/* Client Preparation Tips */}
-            <div className="rounded-3xl bg-[#FAF7F2] border border-[#DFCBB0] p-8 shadow-lg space-y-4">
+            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-8 shadow-lg space-y-4">
               <h3 className="font-display-luxury text-xl font-bold text-[#2A231E]">
                 Client Prep Guidelines
               </h3>
               
               <div className="space-y-3 text-xs sm:text-sm text-[#54483F] leading-relaxed font-light">
-                <div className="p-3.5 rounded-xl bg-[#F7F1E7] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     ☀️ Spray Tan Preparation (R420)
                   </strong>
                   Exfoliate thoroughly 24 hours prior. Arrive with clean, bare skin—free of perfumes, deodorants, or body lotions. Wear loose, dark clothing and flip-flops to your session.
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-[#F7F1E7] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     💄 Makeup Appointment Preparation
                   </strong>
                   Arrive with a freshly cleansed face and your favorite daily moisturizer applied. If you have inspiration photos or your dress fabric/color, share them prior to your consultation.
                 </div>
 
-                <div className="p-3.5 rounded-xl bg-[#F7F1E7] border-l-3 border-[#A8752D]">
+                <div className="p-3.5 rounded-xl bg-[#ECDCC3] border-l-3 border-[#A8752D]">
                   <strong className="text-[#362B25] font-semibold block mb-0.5">
                     🧴 Premium Sunbed Tanning Lotions
                   </strong>
@@ -166,7 +166,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
             </div>
 
             {/* Kroonstad Map Frame */}
-            <div className="rounded-3xl bg-[#FAF7F2] border border-[#DFCBB0] p-4 shadow-lg overflow-hidden">
+            <div className="rounded-3xl bg-[#F4EADB] border border-[#DFCBB0] p-4 shadow-lg overflow-hidden">
               <div className="rounded-2xl overflow-hidden border border-[#D9C4A1] relative h-64 bg-[#EADDCB]">
                 {/* Embed OpenStreetMap / Interactive Map for Kroonstad */}
                 <iframe
@@ -176,7 +176,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenBooking })
                   loading="lazy"
                 />
                 
-                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#FAF7F2]/95 backdrop-blur-sm border border-[#D8C09A] flex items-center justify-between shadow-md">
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#F4EADB]/95 backdrop-blur-sm border border-[#D8C09A] flex items-center justify-between shadow-md">
                   <div className="space-y-0.5">
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#8A5E22]">
                       Noewel Studio

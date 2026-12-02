@@ -23,7 +23,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
 
 
   return (
-    <section id="services" className="py-24 relative bg-[#FAF7F2]">
+    <section id="services" className="py-24 relative bg-[#F4EADB]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -43,7 +43,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               onClick={() => setSelectedFilter('all')}
               className={`px-5 py-2 rounded-full text-xs font-medium uppercase tracking-wider transition-all cursor-pointer ${
                 selectedFilter === 'all'
-                  ? 'bg-[#FAF7F2] text-[#2C2420] shadow-sm font-semibold'
+                  ? 'bg-[#F4EADB] text-[#2C2420] shadow-sm font-semibold'
                   : 'text-[#6E6157] hover:text-[#2C2420]'
               }`}
             >
@@ -53,7 +53,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               onClick={() => setSelectedFilter('makeup')}
               className={`px-5 py-2 rounded-full text-xs font-medium uppercase tracking-wider transition-all cursor-pointer ${
                 selectedFilter === 'makeup'
-                  ? 'bg-[#FAF7F2] text-[#2C2420] shadow-sm font-semibold'
+                  ? 'bg-[#F4EADB] text-[#2C2420] shadow-sm font-semibold'
                   : 'text-[#6E6157] hover:text-[#2C2420]'
               }`}
             >
@@ -63,7 +63,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               onClick={() => setSelectedFilter('tanning')}
               className={`px-5 py-2 rounded-full text-xs font-medium uppercase tracking-wider transition-all cursor-pointer ${
                 selectedFilter === 'tanning'
-                  ? 'bg-[#FAF7F2] text-[#2C2420] shadow-sm font-semibold'
+                  ? 'bg-[#F4EADB] text-[#2C2420] shadow-sm font-semibold'
                   : 'text-[#6E6157] hover:text-[#2C2420]'
               }`}
             >
@@ -77,7 +77,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
           {filteredServices.map((service) => (
             <div
               key={service.id}
-              className={`rounded-2xl bg-[#FAF7F2] border transition-all duration-300 flex flex-col justify-between overflow-hidden relative group hover:-translate-y-1 hover:shadow-xl ${
+              className={`rounded-2xl bg-[#F4EADB] border transition-all duration-300 flex flex-col justify-between overflow-hidden relative group hover:-translate-y-1 hover:shadow-xl ${
                 service.popular
                   ? 'border-[#B98544] shadow-md ring-1 ring-[#B98544]/40'
                   : 'border-[#E7D7C1] shadow-xs'
@@ -124,7 +124,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                         className={`w-full h-full object-cover ${service.imagePosition ?? 'object-center'} group-hover:scale-105 transition-transform duration-500`}
                         referrerPolicy="no-referrer"
                       />
-                      <div className="absolute inset-x-0 bottom-0 h-1/5 bg-gradient-to-t from-[#FAF7F2] to-transparent pointer-events-none" />
+                      <div className="absolute inset-x-0 bottom-0 h-1/5 bg-gradient-to-t from-[#F4EADB] to-transparent pointer-events-none" />
                     </>
                   )}
                 </div>
@@ -165,7 +165,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                         </span>
                       )}
                       {service.duration && (
-                        <span className="ml-auto text-[11px] text-[#85766C] px-2 py-0.5 rounded-full bg-[#F3E8DB]">
+                        <span className="ml-auto text-[11px] text-[#85766C] px-2 py-0.5 rounded-full bg-[#E9D9C0]">
                           {service.duration}
                         </span>
                       )}
@@ -209,7 +209,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                 <div className="pt-4">
                   <button
                     onClick={() => onSelectServiceForBooking(service)}
-                    className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#FAF7F2] border border-[#B98544] text-[#7F5319] hover:bg-[#A8752D] hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors cursor-pointer"
+                    className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#F4EADB] border border-[#B98544] text-[#7F5319] hover:bg-[#A8752D] hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors cursor-pointer"
                     id={`book-btn-${service.id}`}
                   >
                     <MessageCircle className="w-3.5 h-3.5" />
