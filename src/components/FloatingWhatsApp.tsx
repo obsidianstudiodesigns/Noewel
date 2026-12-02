@@ -10,8 +10,8 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenBookin
   return (
     <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-2">
       {/* Floating Tooltip */}
-      <div className="hidden sm:block px-3 py-1.5 rounded-full bg-[#E8D5B8] border border-[#D6BC94] text-[#2C2420] text-xs shadow-lg animate-pulse">
-        <span className="font-medium text-[#8A5E22]">Book Your Glow</span> · WhatsApp
+      <div className="hidden sm:block px-3 py-1.5 rounded-full bg-[#1C221E] border border-[#5A4D36] text-[#F1E7D8] text-xs shadow-lg animate-pulse">
+        <span className="font-medium text-[#D4A865]">Book Your Glow</span> · WhatsApp
       </div>
 
       {/* Floating WhatsApp Action Button */}

@@ -10,10 +10,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
   return (
     <section
       id="home"
-      className="relative isolate w-full flex flex-col overflow-hidden bg-[#14110E] pb-8 sm:pb-10"
+      className="relative isolate w-full flex flex-col overflow-hidden bg-[#131715] pb-8 sm:pb-10"
     >
       {/* Dark strip behind the fixed navbar so the wallpaper starts cleanly below it */}
-      <div className="h-[76px] sm:h-[84px] bg-[#14110E]" aria-hidden="true" />
+      <div className="h-[76px] sm:h-[84px] bg-[#131715]" aria-hidden="true" />
 
       {/* Landing wallpaper: shown at its native proportions so the model and NOEWEL emblem are never cropped */}
       <div className="relative w-full">
@@ -29,8 +29,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           id="hero-first-page-wallpaper"
         />
         {/* Soft fade from the photo into the dark content panel */}
-        <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#14110E] pointer-events-none" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A063]/60 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-[12%] bg-gradient-to-b from-transparent to-[#131715] pointer-events-none" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#232A25]/60 to-transparent" />
       </div>
 
       {/* Main Interactive Content Layer */}
@@ -44,7 +44,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
             </h2>
             <h1 className="font-display-luxury text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
               Professional Makeup <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F5DDB8] via-[#DBA054] to-[#B98544]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F5DDB8] via-[#232A25] to-[#B98544]">
                 & Sun-Kissed Tanning
               </span>
             </h1>

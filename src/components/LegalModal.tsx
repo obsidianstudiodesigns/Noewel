@@ -17,19 +17,19 @@ interface LegalModalProps {
 }
 
 const H = ({ children }: { children: React.ReactNode }) => (
-  <h4 className="font-display-luxury text-sm font-bold uppercase tracking-wider text-[#2C2420] pt-5">{children}</h4>
+  <h4 className="font-display-luxury text-sm font-bold uppercase tracking-wider text-[#F1E7D8] pt-5">{children}</h4>
 );
 const P = ({ children }: { children: React.ReactNode }) => (
-  <p className="text-sm text-[#4F4139] leading-relaxed">{children}</p>
+  <p className="text-sm text-[#CFC4B4] leading-relaxed">{children}</p>
 );
 const UL = ({ children }: { children: React.ReactNode }) => (
-  <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#4F4139] leading-relaxed marker:text-[#A8752D]">{children}</ul>
+  <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#CFC4B4] leading-relaxed marker:text-[#C9A063]">{children}</ul>
 );
 
 const contactLine = (
   <>
-    {BUSINESS_INFO.informationOfficer} · <a className="underline text-[#8A5E22]" href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email}</a> ·{' '}
-    <a className="underline text-[#8A5E22]" href={`tel:${BUSINESS_INFO.phoneRaw}`}>{BUSINESS_INFO.phoneDisplay}</a>
+    {BUSINESS_INFO.informationOfficer} · <a className="underline text-[#D4A865]" href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email}</a> ·{' '}
+    <a className="underline text-[#D4A865]" href={`tel:${BUSINESS_INFO.phoneRaw}`}>{BUSINESS_INFO.phoneDisplay}</a>
   </>
 );
 
@@ -108,7 +108,7 @@ const PrivacyPolicy = () => (
       <li>Object to direct marketing at any time.</li>
       <li>
         Lodge a complaint with the <strong>Information Regulator (South Africa)</strong>:{' '}
-        <a className="underline text-[#8A5E22]" href="https://inforegulator.org.za" target="_blank" rel="noopener noreferrer">inforegulator.org.za</a>.
+        <a className="underline text-[#D4A865]" href="https://inforegulator.org.za" target="_blank" rel="noopener noreferrer">inforegulator.org.za</a>.
       </li>
     </UL>
     <P>
@@ -129,7 +129,7 @@ const TermsAndConditions = () => (
     </P>
 
     <H>1. Business information (ECT Act, section 43)</H>
-    <div className="rounded-xl bg-[#DFC9A8] border border-[#DFCEB7] p-4 text-sm text-[#4F4139] space-y-1">
+    <div className="rounded-xl bg-[#232A25] border border-[#3A3D31] p-4 text-sm text-[#CFC4B4] space-y-1">
       <div><strong>Trading name:</strong> NOEWEL.</div>
       <div><strong>Owner:</strong> {BUSINESS_INFO.owner}</div>
       <div><strong>Legal status:</strong> {BUSINESS_INFO.legalStatus}</div>
@@ -252,7 +252,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
       id="legal-modal-overlay"
     >
       <div
-        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#E8D5B8] rounded-3xl border border-[#D9C4A1] shadow-2xl"
+        className="relative w-full max-w-3xl max-h-[92vh] flex flex-col bg-[#1C221E] rounded-3xl border border-[#5A4D36] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
@@ -261,16 +261,16 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
         <div className="p-5 sm:p-7 pb-0 sm:pb-0 space-y-4">
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 rounded-full bg-[#D6BE98] text-[#4A3D36] hover:bg-[#DFCBB0] transition-colors cursor-pointer"
+            className="absolute top-4 right-4 p-2 rounded-full bg-[#2A302A] text-[#CFC4B4] hover:bg-[#232A25] transition-colors cursor-pointer"
             aria-label="Close"
           >
             <X className="w-5 h-5" />
           </button>
           <div>
-            <h3 className="font-display-luxury text-xl sm:text-2xl font-bold text-[#2C2420]">Legal Information</h3>
-            <p className="text-xs text-[#786659] mt-1">Last updated: {BUSINESS_INFO.legalLastUpdated}</p>
+            <h3 className="font-display-luxury text-xl sm:text-2xl font-bold text-[#F1E7D8]">Legal Information</h3>
+            <p className="text-xs text-[#A89D8E] mt-1">Last updated: {BUSINESS_INFO.legalLastUpdated}</p>
           </div>
-          <div className="flex flex-wrap gap-2 border-b border-[#E5D4BE] pb-4">
+          <div className="flex flex-wrap gap-2 border-b border-[#3A3D31] pb-4">
             {tabs.map((t) => (
               <button
                 key={t.id}
@@ -278,7 +278,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ activeTab, onChangeTab, 
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider transition-colors cursor-pointer ${
                   activeTab === t.id
                     ? 'btn-noewel-gold text-white shadow-sm'
-                    : 'bg-[#E3CCA8] text-[#5E5148] hover:bg-[#E9DAC6]'
+                    : 'bg-[#232A25] text-[#CFC4B4] hover:bg-[#232A25]'
                 }`}
               >
                 {t.icon}

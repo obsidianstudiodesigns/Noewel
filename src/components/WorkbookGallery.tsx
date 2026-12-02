@@ -7,16 +7,16 @@ export const WorkbookGallery: React.FC = () => {
   const [activeModalItem, setActiveModalItem] = useState<TransformationItem | null>(null);
 
   return (
-    <section id="workbook" className="py-24 relative bg-[#E0C9A6] border-t border-[#D6BE98]">
+    <section id="workbook" className="py-24 relative bg-[#171C19] border-t border-[#3A3D31]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-14">
-          <h2 className="font-display-luxury text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2C2420]">
+          <h2 className="font-display-luxury text-3xl sm:text-4xl lg:text-5xl font-bold text-[#F1E7D8]">
             Before & After Artistry
           </h2>
 
-          <p className="text-base text-[#5E5148] font-light max-w-2xl mx-auto leading-relaxed">
+          <p className="text-base text-[#CFC4B4] font-light max-w-2xl mx-auto leading-relaxed">
             Real clients, true beauty unlocked. Each look is customized to honor your natural features,
             skin type, and the sentiment of your celebration.
           </p>
@@ -35,7 +35,7 @@ export const WorkbookGallery: React.FC = () => {
               key={item.id}
               type="button"
               onClick={() => setActiveModalItem(item)}
-              className="relative block w-full rounded-3xl bg-[#E8D5B8] border border-[#DFCBB0] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+              className="relative block w-full rounded-3xl bg-[#1C221E] border border-[#3A3D31] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
               id={`workbook-card-${item.id}`}
               aria-label="View before and after image"
             >
@@ -63,7 +63,7 @@ export const WorkbookGallery: React.FC = () => {
           <div className="relative max-w-4xl w-full" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setActiveModalItem(null)}
-              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#E8D5B8] text-[#3D332D] hover:bg-[#D6BE98] shadow-lg transition-colors cursor-pointer"
+              className="absolute -top-3 -right-3 z-10 p-2 rounded-full bg-[#1C221E] text-[#F1E7D8] hover:bg-[#2A302A] shadow-lg transition-colors cursor-pointer"
               aria-label="Close image"
             >
               <X className="w-5 h-5" />
@@ -71,7 +71,7 @@ export const WorkbookGallery: React.FC = () => {
             <img
               src={activeModalItem.image}
               alt="Noewel makeup before and after"
-              className="w-full h-auto max-h-[88vh] object-contain rounded-2xl border border-[#D6C1A4] shadow-2xl"
+              className="w-full h-auto max-h-[88vh] object-contain rounded-2xl border border-[#3A3D31] shadow-2xl"
               referrerPolicy="no-referrer"
             />
           </div>

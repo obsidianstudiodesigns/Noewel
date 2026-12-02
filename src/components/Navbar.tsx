@@ -19,8 +19,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // At the top of the page the bar is dark so it blends with the hero photo; it turns cream once scrolled
-  const onDark = !isScrolled && !mobileMenuOpen;
+  
+  const onDark = true; // the whole site is dark now, so the bar always uses the light-on-dark styling
 
   const navLinks = [
     { label: 'Home', href: '#home' },
@@ -36,8 +36,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       id="main-navbar"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#E8D5B8]/95 backdrop-blur-md shadow-sm py-2.5 border-b border-[#D6BE98]/60'
-          : 'bg-[#14110E] py-4 border-b border-[#C9A063]/25'
+          ? 'bg-[#131715]/95 backdrop-blur-md shadow-lg py-2.5 border-b border-[#C9A063]/25'
+          : 'bg-[#131715] py-4 border-b border-[#C9A063]/25'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -61,23 +61,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
             ) : (
               <Logo variant="full" size="sm" />
             )}
-            <div className="hidden sm:flex flex-col border-l border-[#D6BC94]/50 pl-3">
-              <span className="text-[10px] tracking-[0.25em] uppercase text-[#8A5E22] font-medium font-sans">
+            <div className="hidden sm:flex lg:hidden 2xl:flex flex-col border-l border-[#5A4D36]/50 pl-3">
+              <span className="text-[10px] tracking-[0.25em] uppercase text-[#D4A865] font-medium font-sans">
                 Professional
               </span>
-              <span className={`text-xs tracking-[0.2em] uppercase font-light font-sans ${onDark ? 'text-white/85' : 'text-[#3D3530]'}`}>
+              <span className={`text-xs tracking-[0.2em] uppercase font-light font-sans ${onDark ? 'text-white/85' : 'text-[#F1E7D8]'}`}>
                 Makeup & Tanning
               </span>
             </div>
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center space-x-7" id="desktop-nav">
+          <nav className="hidden lg:flex items-center space-x-6 xl:space-x-7" id="desktop-nav">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
-                className={`text-xs uppercase tracking-[0.18em] ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#4A403A] hover:text-[#A8752D]'} font-medium transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#A8752D] hover:after:w-full after:transition-all`}
+                className={`text-xs uppercase tracking-[0.18em] whitespace-nowrap ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#CFC4B4] hover:text-[#C9A063]'} font-medium transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#A8752D] hover:after:w-full after:transition-all`}
               >
                 {link.label}
               </a>
@@ -88,11 +88,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
           <div className="hidden md:flex items-center space-x-3">
             <a
               href={`tel:${BUSINESS_INFO.phoneRaw}`}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs tracking-wider uppercase transition-colors ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#594B41] hover:text-[#A8752D]'}`}
+              className={`hidden 2xl:inline-flex items-center gap-1.5 px-3 py-2 text-xs tracking-wider uppercase whitespace-nowrap transition-colors ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#CFC4B4] hover:text-[#C9A063]'}`}
               title="Call Marcelle"
               id="nav-call-btn"
             >
-              <Phone className="w-3.5 h-3.5 text-[#A8752D]" />
+              <Phone className="w-3.5 h-3.5 text-[#C9A063]" />
               <span className="font-medium">{BUSINESS_INFO.phoneDisplay}</span>
             </a>
 
@@ -119,7 +119,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`p-2 rounded-lg focus:outline-none ${onDark ? 'text-white hover:text-[#E2B47A]' : 'text-[#4A403A] hover:text-[#A8752D]'}`}
+              className={`p-2 rounded-lg focus:outline-none ${onDark ? 'text-white hover:text-[#E2B47A]' : 'text-[#CFC4B4] hover:text-[#C9A063]'}`}
               aria-label="Toggle Navigation Menu"
               id="mobile-menu-toggle"
             >
@@ -132,7 +132,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div
-          className="md:hidden bg-[#E8D5B8] border-b border-[#D6BE98] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
+          className="md:hidden bg-[#1C221E] border-b border-[#3A3D31] px-6 pt-4 pb-6 space-y-4 shadow-xl animate-in fade-in slide-in-from-top-4 duration-200"
           id="mobile-drawer"
         >
           <div className="flex flex-col space-y-3 pt-2">
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-sm font-medium tracking-[0.15em] uppercase text-[#4A403A] hover:text-[#A8752D] py-2 border-b border-[#D6BE98]"
+                className="text-sm font-medium tracking-[0.15em] uppercase text-[#CFC4B4] hover:text-[#C9A063] py-2 border-b border-[#3A3D31]"
               >
                 {link.label}
               </a>
@@ -163,10 +163,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
 
             <a
               href={`tel:${BUSINESS_INFO.phoneRaw}`}
-              className="w-full flex items-center justify-center gap-2 py-2.5 rounded-full border border-[#D6BC94] text-[#4A403A] text-xs font-medium uppercase tracking-wider"
+              className="w-full flex items-center justify-center gap-2 py-2.5 rounded-full border border-[#5A4D36] text-[#CFC4B4] text-xs font-medium uppercase tracking-wider"
               id="mobile-drawer-call-btn"
             >
-              <Phone className="w-4 h-4 text-[#A8752D]" />
+              <Phone className="w-4 h-4 text-[#C9A063]" />
               <span>Call {BUSINESS_INFO.phoneDisplay}</span>
             </a>
           </div>

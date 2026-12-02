@@ -2,6 +2,7 @@
 
 @layer base {
   :root {
+    color-scheme: dark;
     --font-serif: 'Cormorant Garamond', Georgia, serif;
     --font-display: 'Cinzel', serif;
     --font-script: 'Italianno', cursive;
@@ -10,8 +11,8 @@
 
   body {
     font-family: var(--font-sans);
-    color: #2C2420;
-    background-color: #E8D5B8;
+    color: #EDE3D3;
+    background-color: #131715;
   }
 
   h1, h2, h3, h4, h5, h6 {
