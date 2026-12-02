@@ -12,8 +12,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
       id="home"
       className="relative isolate w-full flex flex-col overflow-hidden bg-[#14110E] pb-8 sm:pb-10"
     >
-      {/* Cream strip behind the fixed navbar so the wallpaper starts cleanly below it */}
-      <div className="h-[76px] sm:h-[84px] bg-[#FAF7F2]" aria-hidden="true" />
+      {/* Dark strip behind the fixed navbar so the wallpaper starts cleanly below it */}
+      <div className="h-[76px] sm:h-[84px] bg-[#14110E]" aria-hidden="true" />
 
       {/* Landing wallpaper: shown at its native proportions so the model and NOEWEL emblem are never cropped */}
       <div className="relative w-full">

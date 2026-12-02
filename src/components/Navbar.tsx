@@ -19,6 +19,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // At the top of the page the bar is dark so it blends with the hero photo; it turns cream once scrolled
+  const onDark = !isScrolled && !mobileMenuOpen;
+
   const navLinks = [
     { label: 'Home', href: '#home' },
     { label: 'About', href: '#about' },
@@ -34,7 +37,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'bg-[#FAF7F2]/95 backdrop-blur-md shadow-sm py-2.5 border-b border-[#EBDCC8]/60'
-          : 'bg-gradient-to-b from-[#FAF7F2]/90 via-[#FAF7F2]/70 to-transparent py-4'
+          : 'bg-[#14110E] py-4 border-b border-[#C9A063]/25'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -50,7 +53,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
               <span className="text-[10px] tracking-[0.25em] uppercase text-[#8A5E22] font-medium font-sans">
                 Professional
               </span>
-              <span className="text-xs tracking-[0.2em] uppercase text-[#3D3530] font-light font-sans">
+              <span className={`text-xs tracking-[0.2em] uppercase font-light font-sans ${onDark ? 'text-white/85' : 'text-[#3D3530]'}`}>
                 Makeup & Tanning
               </span>
             </div>
@@ -62,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
               <a
                 key={link.label}
                 href={link.href}
-                className="text-xs uppercase tracking-[0.18em] text-[#4A403A] hover:text-[#A8752D] font-medium transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#A8752D] hover:after:w-full after:transition-all"
+                className={`text-xs uppercase tracking-[0.18em] ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#4A403A] hover:text-[#A8752D]'} font-medium transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#A8752D] hover:after:w-full after:transition-all`}
               >
                 {link.label}
               </a>
@@ -73,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
           <div className="hidden md:flex items-center space-x-3">
             <a
               href={`tel:${BUSINESS_INFO.phoneRaw}`}
-              className="inline-flex items-center gap-1.5 px-3 py-2 text-xs tracking-wider uppercase text-[#594B41] hover:text-[#A8752D] transition-colors"
+              className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs tracking-wider uppercase transition-colors ${onDark ? 'text-white/85 hover:text-[#E2B47A]' : 'text-[#594B41] hover:text-[#A8752D]'}`}
               title="Call Marcelle"
               id="nav-call-btn"
             >
@@ -104,7 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-[#4A403A] hover:text-[#A8752D] focus:outline-none"
+              className={`p-2 rounded-lg focus:outline-none ${onDark ? 'text-white hover:text-[#E2B47A]' : 'text-[#4A403A] hover:text-[#A8752D]'}`}
               aria-label="Toggle Navigation Menu"
               id="mobile-menu-toggle"
             >
